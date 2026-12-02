@@ -21,6 +21,8 @@
 
 ![资产错配、现实脆弱性与有利期权赔率的交集](docs/assets/opportunity-intersection.png)
 
+**[在 B 站查看完整视频效果](https://www.bilibili.com/video/BV1gQ1kzqEMd/?vd_source=db64a6a12d7e62f2c0a80895156f2fb4)**
+
 | 条件 | 系统需要回答的问题 |
 |---|---|
 | 资产可能存在价格错配 | 与哪个经济参照相比？长期价值锚是否变化？历史关系是否已经失效？ |
